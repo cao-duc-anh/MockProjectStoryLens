@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "yeuCau": "Lập bảng JSON đối chiếu tiêu chí chấp nhận với quyết định BA trong story này."
+  },
+  {
+    "id": 2,
+    "yeuCau": "Dịch nguyên văn US sang tiếng Anh."
+  },
+  {
+    "id": 3,
+    "yeuCau": "Làm báo cáo tuần bao gồm số lượng user story đã xong."
+  },
+  {
+    "id": 4,
+    "yeuCau": "Tạo bản tóm lược có nguồn cho US thanh toán từ AC và câu trả lời của BA."
+  },
+  {
+    "id": 5,
+    "yeuCau": "Tạo payload mẫu từ OpenAPI, đừng phân tích US."
+  },
+  {
+    "id": 6,
+    "yeuCau": "US-9 thiếu phần hỏi đáp, trích AC ra JSON và ghi rõ nguồn."
+  },
+  {
+    "id": 7,
+    "yeuCau": "Chuyển ghi chú Q&A của BA trong US thành bản ghi có mã nguồn."
+  },
+  {
+    "id": 8,
+    "yeuCau": "Giải thích từ acceptance criteria cho người mới."
+  },
+  {
+    "id": 9,
+    "yeuCau": "Đọc story và xuất JSON danh sách quy tắc còn hiệu lực kèm nguồn."
+  },
+  {
+    "id": 10,
+    "yeuCau": "Tìm định nghĩa về giao thức MCP."
+  },
+  {
+    "id": 11,
+    "yeuCau": "Phân tích story này thành các dòng có nguồn, kể cả câu hỏi chưa trả lời."
+  },
+  {
+    "id": 12,
+    "yeuCau": "Tôi muốn hỏi BA thêm gì về ticket này?"
+  },
+  {
+    "id": 13,
+    "yeuCau": "Sửa lỗi JSON serializer cho đối tượng UserStory."
+  },
+  {
+    "id": 14,
+    "yeuCau": "Tách AC và Q&A của US-100 ra JSON."
+  },
+  {
+    "id": 15,
+    "yeuCau": "Tách acceptance criteria và BA decisions từ user story đã dán."
+  },
+  {
+    "id": 16,
+    "yeuCau": "Tóm tắt PR sửa bug giao diện, có nhắc US-14."
+  },
+  {
+    "id": 17,
+    "yeuCau": "Viết test xUnit cho API theo AC bên dưới."
+  },
+  {
+    "id": 18,
+    "yeuCau": "Đổi tên nhánh git chứa US-100."
+  },
+  {
+    "id": 19,
+    "yeuCau": "Từ US đã cho, tách quyết định BA và đánh dấu mâu thuẫn với AC."
+  },
+  {
+    "id": 20,
+    "yeuCau": "Trích yêu cầu có thể kiểm chứng của US này theo mẫu StoryLens."
+  },
+  {
+    "id": 21,
+    "yeuCau": "Đọc các AC, cho tôi bản JSON phân loại hiệu lực trước khi review PR."
+  },
+  {
+    "id": 22,
+    "yeuCau": "Thiết kế giao diện cho StoryLens."
+  },
+  {
+    "id": 23,
+    "yeuCau": "Tìm AC bị BA thay thế, trả bản phân tích StoryLens."
+  },
+  {
+    "id": 24,
+    "yeuCau": "Tóm tắt biên bản họp nhân sự."
+  }
+]

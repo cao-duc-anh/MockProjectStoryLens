@@ -1,0 +1,9 @@
+US-17 | Giao hàng
+Q1 | [Kho thử] C0 Đề nghị miễn phí.
+Q2 | [Kho thử] C1 Tính phụ phí.
+Q3 | [Kho thử] C2 Áp dụng bảng giá cũ.
+
+US-18 | Hẹn giờ
+Q1 | [Kho thử] C2 Cho đổi giờ.
+Q2 | [Kho thử] C0 Cho đổi ngày.
+Q3 | [Kho thử] C8 Khách tự nhận.

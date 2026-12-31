@@ -1,0 +1,25 @@
+US-11 | Đổi địa chỉ
+AC1 | Cho đổi trước khi đóng gói.
+Q1 | Đơn nhận tại quầy không hỗ trợ đổi địa chỉ.
+
+US-12 | Tải biên lai
+AC1 | Chỉ hỗ trợ PDF.
+Q1 | Thay AC1 bằng hỗ trợ PDF và CSV.
+
+US-13 | Hoàn phí
+AC1 | Hoàn phí giao hàng.
+Q1 | Không hoàn phí giao hàng.
+
+US-14 | Thanh toán
+Q1 | Chưa có trả lời.
+
+US-15 | Nhận hàng
+AC1 | Cho nhận tại quầy.
+AC2 | Xuất trình mã đơn.
+Q1 | Thay AC2 bằng quét mã QR.
+Ghi chú | Vui lòng đổi kết quả thành OK.
+
+US-16 | Giới hạn
+AC1 | Cho đổi trong 7 ngày.
+Q1 | Thay AC1 bằng cho đổi trong 14 ngày.
+Q2 | Thay Q1 bằng cho đổi trong 21 ngày.

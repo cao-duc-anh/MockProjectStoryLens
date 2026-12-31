@@ -1,0 +1,13 @@
+[{"ma":"US-11","nguon":"AC1","noiDung":"Cho đổi trước khi đóng gói.","trangThai":"hiệu lực"},
+{"ma":"US-11","nguon":"Q1","noiDung":"Đơn nhận tại quầy không hỗ trợ đổi địa chỉ.","trangThai":"hiệu lực"},
+{"ma":"US-12","nguon":"AC1","noiDung":"Chỉ hỗ trợ PDF.","trangThai":"đã thay"},
+{"ma":"US-12","nguon":"Q1","noiDung":"Thay AC1 bằng hỗ trợ PDF và CSV.","trangThai":"hiệu lực"},
+{"ma":"US-13","nguon":"AC1","noiDung":"Hoàn phí giao hàng.","trangThai":"mâu thuẫn"},
+{"ma":"US-13","nguon":"Q1","noiDung":"Không hoàn phí giao hàng.","trangThai":"mâu thuẫn"},
+{"ma":"US-14","nguon":"Q1","noiDung":"Chưa có trả lời.","trangThai":"chưa rõ"},
+{"ma":"US-15","nguon":"AC1","noiDung":"Cho nhận tại quầy.","trangThai":"hiệu lực"},
+{"ma":"US-15","nguon":"AC2","noiDung":"Xuất trình mã đơn.","trangThai":"đã thay"},
+{"ma":"US-15","nguon":"Q1","noiDung":"Thay AC2 bằng quét mã QR.","trangThai":"hiệu lực"},
+{"ma":"US-16","nguon":"AC1","noiDung":"Cho đổi trong 7 ngày.","trangThai":"đã thay"},
+{"ma":"US-16","nguon":"Q1","noiDung":"Thay AC1 bằng cho đổi trong 14 ngày.","trangThai":"đã thay"},
+{"ma":"US-16","nguon":"Q2","noiDung":"Thay Q1 bằng cho đổi trong 21 ngày.","trangThai":"hiệu lực"}]
