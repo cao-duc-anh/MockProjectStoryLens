@@ -1,0 +1,39 @@
+{
+  "ma": "US-001",
+  "tieuDe": "Hủy đơn hàng",
+  "tomTat": "Chỉ chủ đơn được hủy đơn Chờ xử lý hoặc Đã xác nhận, từ chối đơn Đang giao, Đã giao hoặc Đã hủy, khi hủy thành công chuyển đơn sang Đã hủy, gửi email xác nhận và nếu đã thanh toán thì khởi tạo hoàn tiền không bao gồm phí giao hàng.",
+  "tieuChi": [
+    {
+      "ma": "AC-01",
+      "noiDung": "Chỉ chủ đơn được hủy."
+    },
+    {
+      "ma": "AC-02",
+      "noiDung": "Cho phép hủy đơn Chờ xử lý hoặc Đã xác nhận."
+    },
+    {
+      "ma": "AC-03",
+      "noiDung": "Từ chối đơn Đang giao, Đã giao hoặc Đã hủy."
+    },
+    {
+      "ma": "AC-04",
+      "noiDung": "Nếu đã thanh toán thì khởi tạo hoàn tiền."
+    },
+    {
+      "ma": "AC-05",
+      "noiDung": "Hủy thành công chuyển đơn sang Đã hủy."
+    }
+  ],
+  "hoiDap": [
+    {
+      "ma": "Q01",
+      "hoi": "Hoàn cả phí giao hàng?",
+      "dap": "Loại phí giao hàng khỏi khoản hoàn."
+    },
+    {
+      "ma": "Q02",
+      "hoi": "Có thông báo không?",
+      "dap": "Gửi email xác nhận hủy."
+    }
+  ]
+}

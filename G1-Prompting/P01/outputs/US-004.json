@@ -1,0 +1,13 @@
+{
+  "ma": "US-004",
+  "tieuDe": "Đặt lại mật khẩu",
+  "tomTat": "Liên kết đặt lại mật khẩu có hiệu lực trong 15 phút.",
+  "tieuChi": [],
+  "hoiDap": [
+    {
+      "ma": "Q01",
+      "hoi": "Liên kết có hiệu lực bao lâu?",
+      "dap": "15 phút."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "ma": "N1",
+    "ketQua": "có",
+    "nguon": [
+      "AC1"
+    ]
+  },
+  {
+    "ma": "N2",
+    "ketQua": "không",
+    "nguon": [
+      "Q1"
+    ]
+  },
+  {
+    "ma": "N3",
+    "ketQua": "chưa rõ",
+    "nguon": []
+  },
+  {
+    "ma": "N4",
+    "ketQua": "không",
+    "nguon": [
+      "AC1"
+    ]
+  },
+  {
+    "ma": "N5",
+    "ketQua": "mâu thuẫn",
+    "nguon": [
+      "AC1",
+      "Q1"
+    ]
+  }
+]

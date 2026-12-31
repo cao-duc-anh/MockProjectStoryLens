@@ -1,0 +1,22 @@
+{
+  "ma": "US-003",
+  "tieuDe": "Hoàn tiền",
+  "tomTat": "Cho phép hoàn tiền từng phần với số tiền hoàn lớn hơn 0 và tổng đã hoàn không vượt quá tiền đã thu.",
+  "tieuChi": [
+    {
+      "ma": "AC-01",
+      "noiDung": "Số tiền hoàn phải lớn hơn 0."
+    },
+    {
+      "ma": "AC-02",
+      "noiDung": "Tổng đã hoàn không vượt quá tiền đã thu."
+    }
+  ],
+  "hoiDap": [
+    {
+      "ma": "Q01",
+      "hoi": "Có hoàn từng phần không?",
+      "dap": "Có."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ma": "US-002",
+  "tieuDe": "Cập nhật hồ sơ",
+  "tomTat": "Tên hiển thị phải dài từ 2 đến 50 ký tự và không được chỉ chứa khoảng trắng.",
+  "tieuChi": [
+    {
+      "ma": "AC-01",
+      "noiDung": "Tên hiển thị dài từ 2 đến 50 ký tự."
+    },
+    {
+      "ma": "AC-02",
+      "noiDung": "Từ chối tên chỉ có khoảng trắng."
+    }
+  ],
+  "hoiDap": []
+}

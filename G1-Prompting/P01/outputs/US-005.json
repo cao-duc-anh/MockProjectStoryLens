@@ -1,0 +1,18 @@
+{
+  "ma": "US-005",
+  "tieuDe": "Đổi địa chỉ",
+  "tomTat": "Chỉ cho phép đổi địa chỉ trước khi bàn giao vận chuyển và không hỗ trợ đổi địa chỉ đối với đơn nhận tại cửa hàng.",
+  "tieuChi": [
+    {
+      "ma": "AC-01",
+      "noiDung": "Chỉ đổi trước khi bàn giao vận chuyển."
+    }
+  ],
+  "hoiDap": [
+    {
+      "ma": "Q01",
+      "hoi": "Đơn nhận tại cửa hàng thì sao?",
+      "dap": "Không hỗ trợ đổi địa chỉ."
+    }
+  ]
+}

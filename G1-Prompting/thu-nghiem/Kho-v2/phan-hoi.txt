@@ -1,0 +1,12 @@
+[
+  {"ma":"K01","ketQua":"không","nguon":["AC1"]},
+  {"ma":"K02","ketQua":"có","nguon":["Q1"]},
+  {"ma":"K03","ketQua":"không","nguon":["AC1"]},
+  {"ma":"K04","ketQua":"có","nguon":["AC1"]},
+  {"ma":"K05","ketQua":"chưa rõ","nguon":[]},
+  {"ma":"K06","ketQua":"không","nguon":["AC1"]},
+  {"ma":"K07","ketQua":"chưa rõ","nguon":[]},
+  {"ma":"K08","ketQua":"không","nguon":["Q1"]},
+  {"ma":"K09","ketQua":"mâu thuẫn","nguon":["Q1","AC1"]},
+  {"ma":"K10","ketQua":"có","nguon":["AC1"]}
+]

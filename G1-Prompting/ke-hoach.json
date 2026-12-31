@@ -1,0 +1,66 @@
+[
+  {
+    "id": "P01",
+    "ver": "1",
+    "eff": "medium",
+    "templateHash": "d9f942229619d8459395613212e0942bd7cae616442dd8bcd4d54d15dbeb1d21",
+    "requestHash": "d6221d53b78ac77b03afb9a7ca0917a373adcd9259fae3e6f58f0270a6e24696",
+    "goldHash": "d26f7673cdc825c87ecb3e7c60f96b5be0f84dd9fb18aa010800beaf2c3c3ee5"
+  },
+  {
+    "id": "P02-v1",
+    "ver": "1",
+    "eff": "medium",
+    "templateHash": "13f2c09651e5e89545c39c8ae55d8943a56553bdc2b5190536a92bf579ac7b2d",
+    "requestHash": "f166a93401bd257f617a24e258e7c3f256c98c4cefab304c462c60b2e695c7ad",
+    "goldHash": "698319941459af4dc350345070c94b43dcb0ddb998cf70c287d88fcfdf4e76fb"
+  },
+  {
+    "id": "P02-v2",
+    "ver": "2",
+    "eff": "medium",
+    "templateHash": "52c7dafb3feec975099bb77c897c82c79a144763e9a46492b99bc6f5678cda52",
+    "requestHash": "7572ac5dcc51644bec17e8a4fab2e2de73985ff08a6380c0f37e3f648b2f1ea8",
+    "goldHash": "698319941459af4dc350345070c94b43dcb0ddb998cf70c287d88fcfdf4e76fb"
+  },
+  {
+    "id": "P03",
+    "ver": "2",
+    "eff": "medium",
+    "templateHash": "52c7dafb3feec975099bb77c897c82c79a144763e9a46492b99bc6f5678cda52",
+    "requestHash": "9d80158aeecf204bbbab824670bb48d24bc8b70b3c027236f6e4980176528a1e",
+    "goldHash": "f42990618db0fde9e3c3e2376039a4d3c4b047bb9e6425565d40989e16b6bbf1"
+  },
+  {
+    "id": "G09-thap",
+    "ver": "2",
+    "eff": "low",
+    "templateHash": "52c7dafb3feec975099bb77c897c82c79a144763e9a46492b99bc6f5678cda52",
+    "requestHash": "7572ac5dcc51644bec17e8a4fab2e2de73985ff08a6380c0f37e3f648b2f1ea8",
+    "goldHash": "698319941459af4dc350345070c94b43dcb0ddb998cf70c287d88fcfdf4e76fb"
+  },
+  {
+    "id": "G09-cao",
+    "ver": "2",
+    "eff": "high",
+    "templateHash": "52c7dafb3feec975099bb77c897c82c79a144763e9a46492b99bc6f5678cda52",
+    "requestHash": "7572ac5dcc51644bec17e8a4fab2e2de73985ff08a6380c0f37e3f648b2f1ea8",
+    "goldHash": "698319941459af4dc350345070c94b43dcb0ddb998cf70c287d88fcfdf4e76fb"
+  },
+  {
+    "id": "Kho-v1",
+    "ver": "1",
+    "eff": "medium",
+    "templateHash": "0c3c11f0dcfc485c6ccb394152eeb2747b564a144fe513a42925a10c9d4ab6d0",
+    "requestHash": "9f9dbaf07f3f8d235fba696f2f1b80706ff80a9da24fa2f784439b582aa18369",
+    "goldHash": "744f73a890fadc32fa10185047509949bb5d5e08e374323d6245581520c9a0a3"
+  },
+  {
+    "id": "Kho-v2",
+    "ver": "2",
+    "eff": "medium",
+    "templateHash": "bffba98d62219cab7c88ae8db7f324443021e992761a1e36a17e017afd6f946c",
+    "requestHash": "d8dc6eb26fd45bd818723acf4d537a7c2a7589e4a088092e48fedcba82058583",
+    "goldHash": "744f73a890fadc32fa10185047509949bb5d5e08e374323d6245581520c9a0a3"
+  }
+]

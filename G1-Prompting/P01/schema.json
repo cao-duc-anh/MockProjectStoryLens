@@ -1,0 +1,72 @@
+{
+  "type": "object",
+  "properties": {
+    "ma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tieuDe": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tomTat": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tieuChi": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ma": {
+            "type": "string",
+            "minLength": 1
+          },
+          "noiDung": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ma",
+          "noiDung"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "hoiDap": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ma": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hoi": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dap": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ma",
+          "hoi",
+          "dap"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "ma",
+    "tieuDe",
+    "tomTat",
+    "tieuChi",
+    "hoiDap"
+  ],
+  "additionalProperties": false
+}

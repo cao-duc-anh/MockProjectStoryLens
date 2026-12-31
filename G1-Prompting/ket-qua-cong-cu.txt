@@ -1,0 +1,6 @@
+P02-v2 — 12 dòng đã qua lược đồ và kiểm tra nguồn.
+P03 — 5 dòng đã qua lược đồ và kiểm tra nguồn.
+Kho-v2 — 10 dòng đã qua lược đồ và kiểm tra nguồn.
+Chặn ca âm — lỗi cấu trúc
+Chặn ca âm — lỗi nghiệp vụ
+Chặn ca âm — lỗi nghiệp vụ

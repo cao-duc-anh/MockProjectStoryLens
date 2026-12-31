@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "properties": {
+    "ma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ketQua": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "có",
+        "không",
+        "chưa rõ",
+        "mâu thuẫn"
+      ]
+    },
+    "nguon": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "ma",
+    "ketQua",
+    "nguon"
+  ],
+  "additionalProperties": false
+}

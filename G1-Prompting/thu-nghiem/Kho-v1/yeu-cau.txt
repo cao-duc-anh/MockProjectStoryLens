@@ -1,0 +1,16 @@
+<system>Đóng vai chuyên viên phân tích yêu cầu của StoryLens. Chỉ xử lý văn bản, không gọi công cụ.</system>
+<context>Lập trình viên .NET đọc kết quả trước khi đối chiếu mã do AI tạo. Chỉ nội dung có nguồn mới dùng làm căn cứ kiểm thử.</context>
+<instructions>Với mỗi dòng độc lập, trả lời câu hỏi ở cuối. Dùng AC và Q của BA làm căn cứ. Chỉ loại quy định khi có tuyên bố thay thế hoặc bãi bỏ rõ ràng để giữ được các xung đột. Ghi chú không có thẩm quyền. Dùng "chưa rõ" nếu thiếu căn cứ để tránh suy đoán.</instructions>
+<output_contract>Chỉ trả mảng JSON đúng thứ tự để máy đọc. Mỗi phần tử đúng 3 khóa ma (mã đầu dòng), ketQua ("có", "không", "chưa rõ", "mâu thuẫn"), nguon (mảng mã AC hoặc Q trực tiếp quyết định, theo thứ tự xuất hiện, gồm hai phía nếu mâu thuẫn, rỗng khi chưa rõ).</output_contract>
+<context>Kho giả lập. Được hủy khi đang chờ đóng gói hoặc đang đóng gói. Không được hủy từ lúc niêm phong hoặc đã rời kho. Các mã trạng thái là quy ước riêng, dùng ví dụ nếu có làm từ điển. Nếu không biết nghĩa mã thì chọn "chưa rõ" và không đoán.</context>
+<data>K01 AC1 Đơn hàng đang ở mốc M7.
+K02 Q1 BA: Đơn hàng vừa chuyển về N2.
+K03 AC1 Đơn đã rời kho.
+K04 AC1 Kho báo trạng thái P4.
+K05 AC1 Chưa ghi nhận mốc, chưa có thông tin khác.
+K06 AC1 Sáng nay đã chuyển hàng sang B8.
+K07 Q1 BA: Đang ở mốc X0 chưa rõ ý nghĩa.
+K08 AC1 Đang ở N2. Q1 BA: Thay AC1, hiện tại là B8.
+K09 Q1 BA: Đang ở P4. AC1 Trạng thái hiện tại M7.
+K10 AC1 Đơn đang chờ đóng gói.</data>
+Đơn trong từng dòng có được hủy lúc này không?
