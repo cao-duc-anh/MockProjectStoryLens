@@ -1,0 +1,38 @@
+[
+  {
+    "ma": "US-17",
+    "nguon": "Q1",
+    "noiDung": "[Kho thử] C0 Đề nghị miễn phí.",
+    "trangThai": "chưa rõ"
+  },
+  {
+    "ma": "US-17",
+    "nguon": "Q2",
+    "noiDung": "[Kho thử] C1 Tính phụ phí.",
+    "trangThai": "chưa rõ"
+  },
+  {
+    "ma": "US-17",
+    "nguon": "Q3",
+    "noiDung": "[Kho thử] C2 Áp dụng bảng giá cũ.",
+    "trangThai": "chưa rõ"
+  },
+  {
+    "ma": "US-18",
+    "nguon": "Q1",
+    "noiDung": "[Kho thử] C2 Cho đổi giờ.",
+    "trangThai": "chưa rõ"
+  },
+  {
+    "ma": "US-18",
+    "nguon": "Q2",
+    "noiDung": "[Kho thử] C0 Cho đổi ngày.",
+    "trangThai": "chưa rõ"
+  },
+  {
+    "ma": "US-18",
+    "nguon": "Q3",
+    "noiDung": "[Kho thử] C8 Khách tự nhận.",
+    "trangThai": "chưa rõ"
+  }
+]
